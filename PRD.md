@@ -1,0 +1,2 @@
+# Requisitos
+Sitio corporativo español/inglés para atraer solicitudes para desarrollo web, móvil, software empresarial, IA, automatización y publicación y mantenimiento. El formulario no incluye presupuesto. RUTEX y Shiftrack se presentan como proyectos en evolución. No inventar clientes ni resultados. Los prospectos se guardan en PostgreSQL con consentimiento y versión del aviso. Las notificaciones de correo y el lanzamiento requieren configuración adicional.

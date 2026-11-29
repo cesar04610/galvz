@@ -1,0 +1,2 @@
+# Instrucciones para agentes
+Trabaja en la copia existente del repositorio; no crees worktrees sin solicitud explícita. Mantén el sitio bilingüe, accesible y sin afirmaciones comerciales no verificadas. No agregues presupuestos al formulario sin autorización. No publiques ni modifiques infraestructura externa sin autorización. No incluyas secretos en el repositorio. Conserva los documentos legales identificados como borrador hasta que se revisen.

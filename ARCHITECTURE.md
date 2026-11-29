@@ -1,0 +1,2 @@
+# Arquitectura
+Next.js App Router sirve páginas localizadas y el endpoint de contacto. Zod valida la entrada y Prisma escribe en PostgreSQL. El formulario muestra resultados explícitos. La limitación en memoria es por proceso y debe sustituirse o complementarse para producción distribuida. Los contenidos están centralizados en `lib/content.ts`; la interfaz y estilos en `components/site.tsx` y `app/globals.css`. Los documentos legales son borradores.
