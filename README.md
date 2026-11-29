@@ -21,4 +21,4 @@ npm test
 npm run build
 ```
 
-Los textos legales son borradores y deben revisarse antes del lanzamiento. El logotipo original no se encontraba disponible como archivo en el repositorio: la marca textual es temporal y debe sustituirse por el archivo original autorizado. Ver [DEPLOYMENT.md](DEPLOYMENT.md) para Railway y pendientes de publicación.
+Los textos legales son borradores y deben revisarse antes del lanzamiento. El encabezado y el pie usan una recreación del logo basada en la referencia compartida. Para actualizarla, sustituye `public/galvz-logo.png` por el archivo definitivo y vuelve a compilar. Ver [DEPLOYMENT.md](DEPLOYMENT.md) para Railway y pendientes de publicación.
