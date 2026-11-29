@@ -13,5 +13,14 @@ export default async function Page({params}: {params: Promise<{lang: string}>}) 
   const logoFile = ['galvz-logo.png', 'galvz-logo.svg', 'galvz-logo.jpg'].find(
     (file) => existsSync(join(process.cwd(), 'public', file)),
   );
-  return <Site lang={lang} logoSrc={logoFile ? `/${logoFile}` : undefined} />;
+  const logoLightFile = ['galvz-logo-light.png', 'galvz-logo-light.svg'].find(
+    (file) => existsSync(join(process.cwd(), 'public', file)),
+  );
+  return (
+    <Site
+      lang={lang}
+      logoSrc={logoFile ? `/${logoFile}` : undefined}
+      logoLightSrc={logoFile && logoLightFile ? `/${logoLightFile}` : undefined}
+    />
+  );
 }

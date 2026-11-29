@@ -7,9 +7,7 @@
   flex-shrink: 0;
   width: 156px;
   height: 58px;
-  border-radius: 5px;
   overflow: hidden;
-  background: #f8fafc;
 }
 
 .brand-image img {
@@ -21,4 +19,29 @@
     width: 124px;
     height: 52px;
   }
+}
+
+/* Logo: dark ink on light backgrounds, light ink on dark backgrounds */
+.brand-image .logo-light { display: none; }
+.brand-light .logo-light,
+html[data-theme=dark] .brand-auto .logo-light { display: block; }
+html[data-theme=dark] .brand-auto .logo-dark { display: none; }
+
+/* Service cards link to the contact form with the service preselected */
+a.service-card { display: block; color: inherit; text-decoration: none; transition: background .2s, box-shadow .2s; }
+a.service-card:hover, a.service-card:focus-visible { background: var(--surface); box-shadow: inset 0 0 0 1px var(--blue); }
+.card-cta { display: inline-flex; align-items: center; gap: 6px; margin-top: 22px; color: var(--blue); font-size: 12px; font-weight: 700; }
+a.service-card:hover .card-cta svg { transform: translateX(3px); }
+.card-cta svg { transition: transform .2s; }
+
+/* WhatsApp alternative in the contact section */
+.contact-alt { margin-top: 48px; padding-top: 32px; border-top: 1px solid #c9dbf5; max-width: 420px; }
+.contact-alt h3 { font: 700 18px Inter, sans-serif; letter-spacing: -.02em; margin: 0 0 8px; color: #0b1220; }
+.contact-alt p { margin: 0 0 20px; color: #5e6c7e; line-height: 1.7; }
+.whatsapp-button { display: inline-flex; align-items: center; gap: 10px; background: #168a4e; color: #fff; padding: 14px 22px; font-weight: 700; font-size: 14px; text-decoration: none; }
+.whatsapp-button:hover { background: #12733f; }
+
+@media (max-width: 650px) {
+  .art-note { display: none; }
+  .whatsapp { right: 16px; bottom: 16px; width: 48px; height: 48px; }
 }
